@@ -1,3 +1,5 @@
+> **Gulfline Code** is an unofficial fork based on the T3 Code source code. It is not affiliated with, endorsed by, or maintained by T3 Tools, Inc. The official project is [pingdotgg/t3code](https://github.com/pingdotgg/t3code). The rest of this README is upstream's and describes the official product.
+
 <p align="center">
   <a href="https://t3.codes">
     <img src="./assets/prod/t3-black-web-icon-192x192.png" width="80" height="80" alt="T3 Code logo" />
