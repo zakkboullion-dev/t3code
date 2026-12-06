@@ -38,7 +38,12 @@ import { createModelSelection, pickModelSelection } from "@t3tools/shared/model"
 import { resolvePastedPath } from "@t3tools/shared/path";
 import * as Equal from "effect/Equal";
 import * as Schema from "effect/Schema";
-import { APP_VERSION, HOSTED_APP_CHANNEL, HOSTED_APP_CHANNEL_LABEL } from "../../branding";
+import {
+  APP_VERSION,
+  HOSTED_APP_CHANNEL,
+  HOSTED_APP_CHANNEL_LABEL,
+  UPSTREAM_PRODUCT_NAME,
+} from "../../branding";
 import { AboutVersionTitle } from "./AboutVersionTitle";
 import { CliCommandSettingsRow } from "./CliCommandSettingsRow";
 import { MobileAppSettingsRow } from "./MobileAppSettingsRow";
@@ -2530,6 +2535,10 @@ export function AboutSettingsPanel() {
             />
           </>
         )}
+        <SettingsRow
+          title={gt`Unofficial fork`}
+          description={gt`An unofficial fork based on the ${{ upstream: UPSTREAM_PRODUCT_NAME }} source code. Not affiliated with, endorsed by, or maintained by T3 Tools, Inc.`}
+        />
         <MobileAppSettingsRow />
         {primaryEnvironmentId === null ? null : (
           <SettingsRow
@@ -2549,7 +2558,7 @@ export function AboutSettingsPanel() {
           {...setting("privacy-policy")}
           description={
             telemetryOff === undefined
-              ? gt`How we handle your data, including the pseudonymous product usage data T3 Code collects.`
+              ? gt`How we handle your data, including the pseudonymous product usage data Gulfline Code collects.`
               : gt`How we handle your data. ${{ telemetryOff }}`
           }
           control={
@@ -2564,7 +2573,7 @@ export function AboutSettingsPanel() {
         />
         <SettingsRow
           {...setting("open-source-licenses")}
-          description={gt`Notices for dependencies, assets, and optional tools used by T3 Code.`}
+          description={gt`Notices for dependencies, assets, and optional tools used by Gulfline Code.`}
           control={
             <Button
               render={<Link to="/settings/open-source-licenses" />}
